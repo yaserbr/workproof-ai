@@ -1,15 +1,15 @@
-هذا المشروع تم بناؤه من قبل:
+Made by :
 
 Amani Althobaiti  
-———
+|
 Yaser Alrashid
-———
+|
 Hadeel Yahya Hakami
-———
+|
 Norah Alhammad 
-———
+|
 Remas Alqarni
-———
+|
 Nawaf Alorabi
 
 # WorkProof AI

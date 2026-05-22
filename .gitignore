@@ -88,7 +88,7 @@ coverage/
 # Vercel
 .vercel/
 AI Employee Policy Assistant/.env
-AI Employee Policy Assistant/.env.*
+AI Employee Policy Assistant/.env
 # Generated app artifacts
 next-env.d.ts
 src/generated/prisma/
